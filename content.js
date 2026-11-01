@@ -14,7 +14,7 @@ window.PORTFOLIO = {
   "cv": "",
   "updated": "October 2026",
   "about": [
-    "I’m a master’s student in <strong>Data Science at ETH Zürich</strong>. Currently, my research interests lie in <strong>computer vision</strong> and <strong>reinforcement learning</strong>, with an interest in their applications to robotics.",
+    "I’m a master’s student in <strong>Data Science at ETH Zürich</strong>. Currently, my research interests lie in <strong>computer vision</strong> and <strong>reinforcement learning</strong>",
     "I’m currently working with the <strong>Computer Vision and Geometry Group at ETH Zürich</strong> and the <strong>Gradient Spaces Lab at Stanford</strong>, investigating how large-scale video diffusion models can solve abstract visual reasoning tasks. This work is supported by a <strong>Swiss AI Initiative Small Project compute grant</strong>.",
     "Previously, I completed my bachelor’s in Artificial Intelligence at <strong>Universitat Autònoma de Barcelona</strong>, graduating first in my cohort. I’ve also been a research intern at the <strong>Centre de Visió per Computador</strong> and <strong>Mitek Systems</strong>, working on visual attention, multimodal Transformers, and document forgery detection."
   ],
