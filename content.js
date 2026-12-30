@@ -84,7 +84,7 @@ window.PORTFOLIO = {
     {
       "id": "spaceflow",
       "year": "2026",
-      "venue": "Preprint 2026",
+      "venue": "3DV 2027",
       "title": "SpaceFlow: Locally Controllable 3D Generation",
       "authors": "Neil De La Fuente*, Joan Lafuente Baeza*, Mukhammadali Sayfiddinov*, Felicia Scharitzer*, Marc Pollefeys, Ata Çelen, Sayan Deb Sarkar†, Elisabetta Fedele†",
       "description": "Training-free 3D generation from geometric primitives, with per-part control over shape adherence and part-specific text or image appearance cues.",
@@ -95,7 +95,7 @@ window.PORTFOLIO = {
       "code": "https://github.com/SpaceFlow3D/spaceflow",
       "bibtex": "@misc{delafuente2026spaceflow,\n  title = {SpaceFlow: Locally Controllable 3D Generation},\n  author = {De La Fuente, Neil and Lafuente Baeza, Joan and Sayfiddinov, Mukhammadali and Scharitzer, Felicia and Pollefeys, Marc and Çelen, Ata and Deb Sarkar, Sayan and Fedele, Elisabetta},\n  year = {2026},\n  note = {Preprint}\n}",
       "video": "https://spaceflow3d.github.io/spaceflow/assets/SpaceFlow-teaser.mp4?v=20261001-v13",
-      "status": "Under review"
+      "status": "Accepted"
     },
     {
       "id": "comics-text-cloze",
